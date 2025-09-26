@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+    <title>Music Player</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="music-player">
+            <img id="music-image" src="" alt="">
+            <audio id="audio" src=""></audio>
+            <div id="music-details">
+                <p class="title"></p>
+                <p class="singer"></p>
+            </div>
+            <div id="progress">
+                <input type="range" id="progress-bar">
+                <div class="times">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+            </div>
+            <div id="controls">
+                <div class="control-btn">
+                    <button id="prev" class="btn">
+                        <i class="fa-solid fa-backward-step"></i>
+                    </button>
+                    <button id="play" class="btn btn-big">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+                    <button id="stop" class="btn btn-big">
+                        <i class="fa-solid fa-stop"></i>
+                    </button>
+                    <button id="next" class="btn">
+                        <i class="fa-solid fa-forward-step"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer-controls">
+                    <button class="dropdown-btn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div>
+                        <i id="volume" class="fa-solid fa-volume-high"></i>
+                        <input type="range" id="volume-bar" max="100" value="100">
+                    </div>
+                </div>
+                <div id="musics">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="js/music.js"></script>
+    <script src="js/musicplayer.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

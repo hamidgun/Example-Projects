@@ -1,0 +1,80 @@
+@use "variables";
+
+// main nav
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+
+    &__logo {
+        height: 70px;
+        width: 70px;
+    }
+
+    &__items {
+        display: flex;
+
+        li {
+            padding: 1rem 1.5rem;
+
+            a {
+                color: #fff;
+                text-transform: uppercase;
+                border-bottom: 3px transparent solid;
+                padding-bottom: .5rem;
+                transition: border-color .5s;
+
+                &:hover {
+                    border-color: variables.$medium-color;
+                    
+
+                }
+
+                &.active {
+                    border-color: variables.$primary-color;
+                }
+            }
+        }
+    }
+}
+
+#header {
+
+    // header home
+
+    &__home {
+        background-image: variables.$bg-image;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+        color: #fff;
+
+        .header-content {
+            text-align: center;
+            padding-top: 30%;
+        }
+
+        h1 {
+            font-size: 4rem;
+            line-height: 1.2;
+        }
+
+        .typewrite {
+            display: block;
+        }
+    }
+
+    // header inner
+
+    &__inner {
+        background-image: variables.$bg-image;
+        background-position: 40% 20%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 10vh;
+        color: #fff;
+        border-bottom: 3px solid variables.$primary-color;
+    }
+}

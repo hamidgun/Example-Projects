@@ -1,0 +1,215 @@
+@use "variables";
+
+.container {
+    max-width: variables.$max-width;
+    padding: 0 1.4rem;
+    margin: auto;
+}
+
+// buttons
+
+%btn-shared {
+    border: none;
+    cursor: pointer;
+    transition: all .5s ease-in-out;
+    display: inline-block;
+    padding: .7rem 2rem;
+
+}
+
+.btn {
+    &-primary {
+        @extend %btn-shared;
+        background-color: variables.$primary-color;
+        color: #333;
+    }
+    &-light {
+        @extend %btn-shared;
+        background-color: variables.$light-color;
+        color: #333;
+    }
+    &-dark {
+        @extend %btn-shared;
+        background-color: variables.$dark-color;
+        color: #fff;
+    }
+}
+
+button[class^='btn-']:hover,
+a[class^='btn-']:hover,
+input[class^='btn-']:hover {
+    background-color: variables.$primary-color;
+}
+
+// background
+
+.bg {
+    &-primary {
+        background-color: variables.$primary-color;
+    }
+    &-dark {
+        background-color: variables.$dark-color;
+    }
+    &-light {
+        background-color: variables.$light-color;
+    }
+}
+
+// padding
+
+.p {
+    &-1 {
+        padding: 1rem;
+    }
+    &-2 {
+        padding: 1.4rem;
+    }
+    &-3 {
+        padding: 1.6rem;
+    }
+    &-4 {
+        padding: 2rem;
+    }
+}
+
+.py {
+    &-1 {
+        padding: 1rem 0;
+    }
+    &-2 {
+        padding: 1.4rem 0;
+    }
+    &-3 {
+        padding: 1.6rem 0;
+    }
+    &-4 {
+        padding: 2rem 0;
+    }
+}
+
+.px {
+    &-1 {
+        padding: 0 1rem;
+    }
+    &-2 {
+        padding: 0 1.4rem;
+    }
+    &-3 {
+        padding: 0 1.6rem;
+    }
+    &-4 {
+        padding: 0 2rem;
+    }
+}
+
+// margin
+
+.m {
+    &-1 {
+        margin: 1rem;
+    }
+    &-2 {
+        margin: 1.4rem;
+    }
+    &-3 {
+        margin: 1.6rem;
+    }
+    &-4 {
+        margin: 2rem;
+    }
+    
+}
+
+.mt {
+    &-1 {
+        margin-top: 1rem;
+    }
+    &-2 {
+        margin-top: 1.4rem;
+    }
+    &-3 {
+        margin-top: 1.6rem;
+    }
+    &-4 {
+        margin-top: 2rem;
+    }
+
+    &-5 {
+        margin-top: 4rem;
+    }
+    
+}
+
+.mb {
+    &-1 {
+        margin-bottom: 1rem;
+    }
+    &-2 {
+        margin-bottom: 1.4rem;
+    }
+    &-3 {
+        margin-bottom: 1.6rem;
+    }
+    &-4 {
+        margin-bottom: 2rem;
+    }
+    
+}
+
+.my {
+    &-1 {
+        margin: 1rem 0;
+    }
+    &-2 {
+        margin: 1.4rem 0;
+    }
+    &-3 {
+        margin: 1.6rem 0;
+    }
+    &-4 {
+        margin: 2rem 0;
+    }
+    
+}
+
+.mx {
+    &-1 {
+        margin: 0 1rem;
+    }
+    &-2 {
+        margin: 0 1.4rem;
+    }
+    &-3 {
+        margin: 0 1.6rem;
+    }
+    &-4 {
+        margin: 0 2rem;
+    }
+    
+}
+
+.text-center {
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    padding-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+
+
+.border-bottom {
+    height: 3px;
+    width: 3rem;
+    background-color: variables.$primary-color;
+    margin: 0 auto 1rem auto;
+}
+
+.lead {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+    word-spacing: 2px;
+}
+

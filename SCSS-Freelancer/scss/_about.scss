@@ -1,0 +1,84 @@
+@use "variables";
+
+
+
+#about {
+
+    &__a {
+        .info {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 1.5rem;
+            justify-content: center;
+            text-align: center;
+
+            img {
+                border: 1px solid variables.$light-color;
+                padding: .5rem;
+            }
+
+            &__bio {
+                border: 1px solid variables.$light-color;
+                padding: 1rem;
+            }
+        }
+    }
+
+    &__b {
+
+        background-color: variables.$dark-color;
+        color: #fff;
+
+        .bar {
+            padding: .5rem 0;
+           
+            .process {
+                background-color: variables.$medium-color;
+                height: 20px;
+
+                div {
+                    background-color: variables.$primary-color;
+                    height: 100%;
+
+                }
+            }
+
+        }
+    }
+    &__c {
+       .about-logos {
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        justify-content: center;
+        align-items: center;
+
+        img {
+            padding: 3rem;
+        }
+       } 
+    }
+    &__d {
+        .references {
+
+            div {
+                margin: 1rem 0;
+            }
+            p {
+                border: 1px solid variables.$medium-color;
+                padding: .5rem;
+                margin-bottom: 1rem;
+            }
+
+            ul {
+
+                display: flex;
+                img {
+                    height: 30px;
+                    width: 30px;
+                    border-radius: 50%;
+                    margin-right: .5rem;
+                }
+            }
+        }
+    }
+}

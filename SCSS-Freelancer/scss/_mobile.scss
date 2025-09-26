@@ -1,0 +1,238 @@
+@use "variables";
+
+// tablets
+
+@media(max-width: 768px) {
+
+    html {
+        font-size: 1rem;
+    }
+    // main.nav
+
+    .main-nav  {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+
+            &__logo {
+                justify-self: center;
+                margin-bottom: 1rem;
+            }
+
+            &__items {
+                justify-content: center;
+            }
+    }
+
+    #main-footer {
+        .footer-content {
+            justify-content: center;
+            align-items: center;
+            height: 5rem;
+            color: #fff;
+            display: grid;
+            text-align: center;
+        }
+    }
+
+        // header
+
+    #header {
+
+            &__home {
+
+                height: 30rem;
+
+                .header-content {
+
+                    padding-top: 10%;
+
+                    h1 {
+                        font-size: 2.5rem;
+                    }
+                }
+            }
+
+            &__inner {
+                height: 12rem;
+            }
+    }
+
+    // home
+
+    #home {
+
+        &__a {
+            .skills {
+                grid-template-columns: repeat(2, 1fr);
+
+                div {
+                    padding: 1rem;
+                }
+            }
+
+        }
+
+        &__b {
+            .profile {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        &__c {
+            .steps {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+        }
+        
+
+    }
+
+    // projects
+
+    #projects {
+        .items {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+    
+}
+
+// mobile
+
+@media(max-width: 576px) {
+
+    html {
+        font-size: .9rem;
+    }
+    // main.nav
+
+    .main-nav  {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+
+            &__logo {
+                justify-self: center;
+                margin-bottom: 1rem;
+            }
+
+            &__items {
+                justify-content: center;
+
+                li {
+                    padding: 1rem;
+                }
+            }
+    }
+
+    #main-footer {
+        .footer-content {
+            justify-content: center;
+            align-items: center;
+            height: 5rem;
+            color: #fff;
+            display: grid;
+            text-align: center;
+        }
+    }
+
+        // header
+
+    #header {
+
+            &__home {
+
+                height: 30rem;
+
+                .header-content {
+
+                    padding-top: 10%;
+
+                    h1 {
+                        font-size: 2.5rem;
+                    }
+                }
+            }
+
+            &__inner {
+                height: 12rem;
+            }
+    }
+
+        // home
+
+    #home {
+
+        &__a {
+            .skills {
+                grid-template-columns: repeat(1, 1fr);
+
+                div {
+                    padding: 1rem;
+                }
+            }
+
+        }
+
+        &__b {
+            .profile {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+        &__c {
+            .steps {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+        }
+        
+
+    }
+        // about
+
+    #about {
+
+        &__a {
+
+            .info {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    }
+        // projects
+
+    #projects {
+        .items {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+
+        // contacts
+    
+    #contact {
+        .contact-a {
+            .form-fields {
+                grid-template-columns: repeat(1, 1fr);
+                gap: 1rem;
+                grid-template-areas:
+                    "name" 
+                    "email"
+                    "subject" 
+                    "phone"
+                    "messagebox"
+                    "submit";
+                }
+        }
+
+        .contact-b {
+            .contact-fields {
+                .container {
+                    grid-template-columns: repeat(1, 1fr);
+                    height: 25rem;
+                }
+            }
+        }
+    }
+
+}

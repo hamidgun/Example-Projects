@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uygulama Em&Rem Units</title>
+    <script src="https://kit.fontawesome.com/2c6fab47d7.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+
+<body>
+    <header class="main-header">
+        <div id="main-nav" class="container">
+            <a href="#" class="main-header__logo">MovieApp</a>
+            <nav class="main-nav">
+                <ul class="main-nav__items">
+                    <li class="main-nav__item">
+                        <a href="#">Movies</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#">Series</a>
+                    </li>
+                    <li class="main-nav__item main-nav__item--login">
+                        <a class="btn btn-primary" href="#">Login</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" onclick="displayMenu()">
+                            <i class="fa fa-bars"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="showcase">
+            <div class="showcase-content">
+                <h1>Welcome to MovieApp</h1>
+                <h2>Millions of movies, TV shows and people to discover. Explore now.</h2>
+            </div>
+        </section>
+        <section class="container" id="how-it-works">
+            <div class="row">
+                <h2 class="section-title">How it works?</h2>
+                <p>
+                    It is a long established fact that a reader will be distracted by the readable content of a page
+                    when looking at its layout.
+                </p>
+            </div>
+            <div class="row">
+                <div class="main-subtitles__items col-3">
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    <h3>
+                        Register
+                    </h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, quis. Eius quas nostrum
+                        voluptate accusamus.
+                    </p>
+                </div>
+                <div class="main-subtitles__items col-3">
+                    <i class="fa-brands fa-buffer"></i>
+                    <h3>
+                        Enjoy!
+                    </h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, quis. Eius quas nostrum
+                        voluptate accusamus.
+                    </p>
+                </div>
+                <div class="main-subtitles__items col-3">
+                    <i class="fa-regular fa-face-smile"></i>
+                    <h3>
+                        Happiness
+                    </h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, quis. Eius quas nostrum
+                        voluptate accusamus.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="features">
+            <div class="row">
+                <div class="features__left col-2"></div>
+                <div class="features__right col-2">
+                    <div>
+                        <h4>
+                            Watch all Movies & TV-Series once they get released!
+                        </h4>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. In deserunt dignissimos odio
+                            magnam rem
+                            dicta obcaecati delectus fuga pariatur. Eaque eius aperiam blanditiis eveniet optio aut!
+                            Earum
+                            dolore nemo perferendis est, molestiae, corrupti asperiores, pariatur ab assumenda ducimus
+                            minima
+                            eius.
+                        </p>
+                        <br>
+                        <a href="#" class="btn btn-secondary" style="margin: 0px;">View features</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="plans">
+            <div class="container">
+                <h5 class="section-title">
+                    Become a Premium Member
+                </h5>
+                <div class="row">
+                    <div class="plan col-3">
+                        <div class="inner-plan">
+
+                            <h6>Free</h6>
+                            <p>
+                                $0/Month
+                            </p>
+                            <ul class="plan__list">
+                                <li>HD avaliable</li>
+                                <li>Unlimited Movies and TV Shows</li>
+                                <li>Watch on your smartphones & tablets</li>
+                                <li>Download and watch offline</li>
+                                <li>Screens you can watchs</li>
+                                <li>First month free</li>
+                            </ul>
+                            <button class="btn btn-secondary">Choose Plan</button>
+                        </div>
+                    </div>
+                    <div class="plan col-3">
+                        <div class="inner-plan recommended_plan">
+                            <h6 class="plan__badge">Recommended</h6>
+                            <h6>Basic</h6>
+                            <p>
+                                $9.99/Month
+                            </p>
+                            <ul class="plan__list">
+                                <li>HD avaliable</li>
+                                <li>Unlimited Movies and TV Shows</li>
+                                <li>Watch on your smartphones & tablets</li>
+                                <li>Download and watch offline</li>
+                                <li>Screens you can watchs</li>
+                                <li>First month free</li>
+                            </ul>
+                            <button class="btn btn-primary">Choose Plan</button>
+                        </div>
+                    </div>
+                    <div class="plan col-3">
+                        <div class="inner-plan">
+                            <h6>Premium</h6>
+                            <p>
+                                $19.99/Month
+                            </p>
+                            <ul class="plan__list">
+                                <li>HD avaliable</li>
+                                <li>Unlimited Movies and TV Shows</li>
+                                <li>Watch on your smartphones & tablets</li>
+                                <li>Download and watch offline</li>
+                                <li>Screens you can watchs</li>
+                                <li>First month free</li>
+                            </ul>
+                            <button class="btn btn-secondary">Choose Plan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="counters" class="row">
+            <div class="row counter">
+                <div class="col-3">
+                    <span class="counter__item">958</span>
+                    <h4>Movies</h4>
+                </div>
+                <div class="col-3">
+                    <span class="counter__item">1001</span>
+                    <h4>TV Shows</h4>
+                </div>
+                <div class="col-3">
+                    <span class="counter__item">10688</span>
+                    <h4>Users</h4>
+                </div>
+            </div>
+
+            <!-- <div class="footer-contents row">
+                <p class="footer-content col-3">958 <br> Movies</p>
+                <p class="footer-content col-3">1375 <br> TV Shows</p>
+                <p class="footer-content col-3">10688 <br> Users</p>
+            </div> -->
+        </section>
+        <section id="moviecards">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title">Latest Movies & TV Shows</h2>
+                </div>
+                <div class="row">
+                    <div class="col-3">
+                        <div class="moviecard">
+
+                            <img class="img-fluid" src="img/poster-1.jpeg" alt="Star Wars">
+
+                            <div class="moviecard__content">
+                                <h3>Star Wars</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, voluptatum.</p>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-3">
+                        <div class="moviecard">
+
+                            <img class="img-fluid" src="img/poster-2.jpeg" alt="The Brain">
+
+                            <div class="moviecard__content">
+                                <h3>The Brain</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, voluptatum.</p>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="moviecard">
+                            <img class="img-fluid" src="img/poster-3.jpeg" alt="The Mummy">
+                            <div class="moviecard__content">
+                                <h3>The Mummy</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, voluptatum.</p>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="links row">
+                <div class="links-left col-2">
+                    <span><a href="#">About</a></span>
+                    <span><a href="#">Blog</a></span>
+                    <span><a href="#">Forum</a></span>
+                    <span><a href="#">Contact</a></span>
+                </div>
+                <div class="links-right col-2">
+                    <a href="#" class="fa fa-facebook"></a>
+                    <a href="#" class="fa fa-twitter"></a>
+                    <a href="#" class="fa fa-instagram"></a>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#"><i class="fa-solid fa-square-caret-up"></i></a>
+
+    <script>
+        function displayMenu() {
+            var link = document.getElementById("main-nav");
+            link.classList.toggle("responsive");
+        }
+    </script>
+    
+
+
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+.signup-page {
+    padding-top: 20px;
+}
+
+.signup-title {
+    text-align: center;
+    font-size: 30px;
+    color: #3e4555;
+}
+
+.signup-form {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+    .signup-form {
+        width: 500px;
+        margin: auto;
+    }
+}
+
+.signup-form label,
+.signup-form input:not([type="checkbox"]) ,
+.signup-form select
+{
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+
+}
+
+.signup-form input[type="checkbox"],
+.signup-form input[type="checkbox"] + label {
+    display: inline-block;
+    width: auto;
+    margin-top: 30px;
+}
+
+.signup-form button[type="submit"] {
+    display: block;
+    margin-top: 30px;
+    margin-left: 0px;
+}
+
+.signup-form input:not([type="checkbox"]) ,
+.signup-form select
+{
+    padding: 10px 15px;
+}
+.signup-form input[type="checkbox"] {
+    appearance: none;
+    border: 1px solid black;
+    width: 16px;
+    height: 16px;
+    vertical-align: bottom;
+    border-radius: 50%;
+}
+
+.signup-form input[type="checkbox"]:hover {
+    background: #0A97B0;
+}
+.signup-form input[type="checkbox"]:checked {
+    background: #E38E49;
+}

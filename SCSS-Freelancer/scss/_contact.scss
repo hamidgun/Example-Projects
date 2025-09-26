@@ -1,0 +1,66 @@
+@use "variables";
+
+#contact {
+
+    .contact-a {
+        .form-fields {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            grid-template-areas:
+                "name email"
+                "subject phone"
+                "messagebox messagebox"
+                "submit submit"
+            ;
+
+            .input {
+                padding: .5rem;
+            }
+
+            .name {
+                grid-area: name;
+            }
+
+            .email {
+                grid-area: email;
+            }
+
+            .subject {
+                grid-area: subject;
+            }
+
+            .phone {
+                grid-area: phone;
+            }
+
+            .message {
+                grid-area: messagebox;
+                height: 10rem;
+
+            }
+
+            button {
+                grid-area: submit;
+            }
+        }
+    }
+
+    .contact-b {
+        .contact-fields {
+            background-color: variables.$primary-color;
+            .container {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                justify-content: center;
+                align-items: center;
+                color: #fff;
+                height: 13rem;
+
+                div {
+                    padding: 1rem;
+                }
+            }
+        }
+    }
+}

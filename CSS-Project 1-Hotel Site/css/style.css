@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+html {
+    font-size: 10px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Open Sans", serif;
+    font-size: 1.6rem;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+h1,
+h2 {
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+p {
+    margin: 1rem 0;
+}
+
+img {
+    width: 100%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* navbar */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #343a40;
+    color: #fff;
+    opacity: 0.8;
+    padding: 0 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    height: 70px;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar .nav-links a {
+    color: #fff;
+    padding: 1rem 2rem;
+    margin: 0 .5rem;
+}
+
+.navbar .nav-links a:hover {
+    border-bottom: 2px solid var(--warning);
+}
+
+.navbar .logo {
+    font-weight: 400;
+}
+
+.navbar h1 {
+    font-size: 3rem;
+}
+
+/* header */
+
+.main-header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7)), url(../img/bg-1.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100 vh;
+    width: 100%;
+    color: var(--white);
+
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    font-size: 2rem;
+}
+
+.header-content span {
+    margin: 2rem 0;
+}
+
+/* icons */
+
+.icons h3 {
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.icons i {
+    background-color: var(--primary);
+    color: #fff;
+    padding: 1rem;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+}
+
+/* customer services */
+
+.about-img-1 {
+    background-image: url(../img/about1.jpeg);
+    background-color: var(--secondary);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 45rem;
+}
+
+.about-img-2 {
+    background-image: url(../img/about2.jpeg);
+    background-color: var(--secondary);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 45rem;
+}
+
+.about-content {
+    color: #fff;
+    align-content: center;
+    text-align: left;
+
+
+}
+
+.about-content h2 {
+    margin-bottom: 3rem;
+    font-size: 3rem;
+    font-weight: 400;
+
+}
+
+.about-content p {
+    margin-bottom: 2rem;
+}
+
+/* rooms & teams */
+
+.room-cards {
+    margin: 2rem;
+}
+
+.room-card {
+    width: 30rem;
+}
+
+.room-content {
+    background-color: var(--warning);
+    color: #fff;
+    padding: 2rem;
+}
+
+.team-cards img {
+    border-radius: 50%;
+}
+
+.team-cards img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+/* contact */
+
+.contact-img {
+    background-image: url(../img/contact.jpeg);
+    background-color: var(--light);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 45rem;
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    height: 45rem;
+
+}
+
+.contact-content h2 {
+    font-size: 3rem;
+    font-weight: 400;
+}
+
+.contact-content h2,
+.form-control div {
+    margin-bottom: 2rem;
+}
+
+.form-control input {
+    width: 100%;
+    height: 4rem;
+    background-color: var(--white);
+    border: 1px solid var(--light);
+    margin-top: 2rem;
+    font-size: 1.6rem;
+    padding: 1rem;
+}
+
+.form-control label {
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+.form-control button {
+    width: 100%;
+}
+
+/* footer */
+
+footer {
+
+    padding: 3rem;
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand {
+    font-size: 3rem;
+    padding: 1rem;
+
+}
+
+.brand i {
+    padding-inline: 1rem;
+
+}
+
+.brand i:hover {
+    opacity: 0.8;
+}
+
+/* blog */
+
+.blog-header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7)), url(../img/bg-2.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 60vh;
+    width: 100%;
+    color: var(--white);
+    
+}
+
+#blog > div{
+    text-align: left;
+}
+
+#blog h2 {
+    font-weight: 400;
+}
+#blog p {
+    padding: 1rem 0;
+}
+
+.blog-img {
+    flex: 30%;
+}
